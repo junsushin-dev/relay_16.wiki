@@ -18,7 +18,7 @@
     - 계정 1: crong / crong
     - 계정 2: jk / relay16
   - 예시화면
-    - ![예시화면](https://i.imgur.com/jKnAq9P.png)
+![예시화면](https://i.imgur.com/jKnAq9P.png)
 
 ## 사용된 기술  
 - Naver Cloud Platform
