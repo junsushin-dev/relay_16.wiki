@@ -8,7 +8,7 @@
 - 키워드를 추출하기 위해서 Tensorflow 라이브러리의 Sequential 모델을 학습시킨 뒤 저장하였다.
 - 채팅내용에서 키워드를 추출할 때는 저장된 모델을 불러와 작업을 진행한다.
 
-## 'data' 폴더 내용
+## data 내용
 - 학습에 사용된 data
 - 데이터 전처리 과정 data
 - `learend model` 학습된 모델
@@ -17,4 +17,6 @@
 - KoNLPy: 한국어 자연어 처리 오픈소스 라이브러리
 - Tensorflow: 파이썬 인공지능 라이브러리 
 
+## 실행 예시
+![](https://files.slack.com/files-pri/T017VULDE49-F018HUTDJE7/image.png)
 
