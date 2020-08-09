@@ -8,8 +8,10 @@
   - api 호출 경로: /api/login/signin 에 POST 메시지
     - POST 메시지 body 형식: {"user_id": "jk", "user_pwd": "relay16"}
     - 리턴되는 메시지 형식: "발급된토큰"
+
 - ID / PW가 일치할 경우 jwt 토큰 발급 (user_id와 secret key를 이용)
   - 발급된 토큰은 client의 cookie에 저장됨
+
 - cookie에 저장된 토큰을 이용하여 main.html 페이지에서 유저의 닉네임을 표시
   - 토큰을 decoding 할 경우 sign 시에 사용한 user_id를 추출 가능
   - user_id를 이용하여 DB의 users table에 Query 하여 유저정보 수령
