@@ -13,7 +13,7 @@
 * db sync by ORM - Sequelize
    > refer : http://52.78.22.201/tutorials/expressjs/expressjs_orm_two/#tocAnchor-1-4
 
-   > !!!!relay16/src/sequelize/models/index.js -- comments part on => `node index.js`  to sync force
+   > !!!!relay16/src/sequelize/models/index.js -- comments part on => `node index.js`  to sync force, this function reset all db, jo sim!!
 
 * db connect config (dotenv)
    > relay_16/src/sequelize/config.js -- using .env file and .gitignore please DM to J180_전세웅 
