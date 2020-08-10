@@ -19,7 +19,7 @@
 
 ## 실행 예시
 `JSON 입력, 콘솔 결과, JSON 출력`
-
+`![img](https://files.slack.com/files-pri/T017VULDE49-F018HUTDJE7/image.png)`
 {
 	"name": "문창주",
 	"line": [
